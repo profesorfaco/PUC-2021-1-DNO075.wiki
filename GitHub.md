@@ -1,4 +1,6 @@
-GitHub es una plataforma de desarrollo colaborativo que utiliza el sistema de control de versiones [Git](https://git-scm.com/). Con el trabajo en repositorios, se puede llevar registro de cambios en archivos compartidos.
+GitHub es una plataforma de desarrollo colaborativo que utiliza el sistema de control de versiones [Git](https://git-scm.com/). 
+
+A una carpeta de trabajo en GiHub se le llama repositorio. En cada repositorio se puede llevar registro detallado de cambios en archivos que contiene.
 
 Cada estudiante en Infografía Digital debe tener [su cuenta en GitHub](https://github.com/join).
 
