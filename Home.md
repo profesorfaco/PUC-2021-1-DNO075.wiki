@@ -1,3 +1,3 @@
-En este Wiki encontrarás páginas que ofrecen nociones básicas sobre los lenguajes [HTML](https://github.com/profesorfaco/dno075-2021-1/wiki/HTML), [CSS](https://github.com/profesorfaco/dno075-2021-1/wiki/CSS), [JavaScript](https://github.com/profesorfaco/dno075-2021-1/wiki/JavaScript) y [SVG](https://github.com/profesorfaco/dno075-2021-1/wiki/SVG).
+En este Wiki encontrarás páginas que ofrecen nociones básicas sobre los lenguajes [HTML](https://github.com/profesorfaco/dno075-2021-1/wiki/HTML), [SVG](https://github.com/profesorfaco/dno075-2021-1/wiki/SVG), [CSS](https://github.com/profesorfaco/dno075-2021-1/wiki/CSS) y [JavaScript](https://github.com/profesorfaco/dno075-2021-1/wiki/JavaScript).
 
 También encontrarás una página que ofrece nociones básicas de la plataforma [GitHub](https://github.com/profesorfaco/dno075-2021-1/wiki/GitHub).
