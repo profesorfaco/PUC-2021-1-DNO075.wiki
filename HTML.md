@@ -12,4 +12,4 @@ Cada elemento de HTML se escribe, generalmente, entre etiquetas: `<etiqueta>cont
 
 Para completar esta introducción básica, conviene revisar: https://developer.mozilla.org/es/docs/Learn/Getting_started_with_the_web/HTML_basics
 
-Y cuando comencemos a utilizar HTML, conviene tener a mano un ayuda-memoria: https://htmlcheatsheet.com/
+Y cuando se comienza a usar HTML, conviene tener a mano un ayuda-memoria: https://htmlcheatsheet.com/
