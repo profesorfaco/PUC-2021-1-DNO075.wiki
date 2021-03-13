@@ -2,7 +2,7 @@
 
 HTML es el lenguaje estándar que describe la estructura de las páginas web. 
 
-Usándolo definimos qué es lo que contiene cada página.
+Con HTML definimos qué es lo que contiene cada página.
 
 HTML5 es la versión más reciente de este lenguaje. 
 
