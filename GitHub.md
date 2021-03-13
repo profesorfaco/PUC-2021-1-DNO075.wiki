@@ -4,18 +4,8 @@ A una carpeta de trabajo en GiHub se le llama repositorio. En cada repositorio s
 
 Cada estudiante en Infografía Digital debe tener [su cuenta en GitHub](https://github.com/join).
 
-Una vez creada la cuenta, es necesario crear un primer repositorio con GitHub: 
+En cada clase, para poder entregar la actividad práctica, debe crear un nuevo repositorio: En la página de "Repositories" encontrarás un botón verde, que dice "New". Presiona ese botón. Eso te llevará a una nueva página, donde tienes que escribir un "Repository name", evita que ese nombre tenga tildes o acentos, y prefiere usar una única palabra (si necesitas usar dos o más palabras, usa guión entre ellas). GitHub revisará si puedes usar el nombre ingresado, y te dará un ticket verde cuando sí se pueda. Por ahora puedes saltarte la "Description". Luego tienes que dejar seleccionada la opción "Public" y **tienes marcar un ticket en la opción de "Initialize this repository with a README"**. Para terminar, dale click al botón verde de "Create repository".
 
-- En la página de "Repositories" encontrarás un botón verde, que dice "New". Presiona ese botón. Eso te llevará a una nueva página, donde tienes que escribir un "Repository name", evita que ese nombre tenga tildes o acentos, y prefiere usar una única palabra (si necesitas usar dos o más palabras, usa guión entre ellas). GitHub revisará si puedes usar el nombre ingresado, y te dará un ticket verde cuando sí se pueda. Por ahora puedes saltarte la "Description". Luego tienes que dejar seleccionada la opción "Public" y **tienes marcar un ticket en la opción de "Initialize this repository with a README"**. Para terminar, dale click al botón verde de "Create repository".
+Si en un repositorio de GitHub se sube un sitio web, con su correspondiente `index.html`, bien podemos hacer que este sitio quede publicado en la Web, en una dirección a la que cualquier persona podría acceder. **Esto se logra aprovechando [GitHub Pages](https://docs.github.com/es/github/working-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)**.
 
-- Si en tu repositorio de GitHub subes un sitio web, con su correspondiente documento `index.html`, bien puedes hacer que este sitio quede publicado en la Web, en una dirección a la que cualquier persona podría acceder. Esto lo puedes hacer si es que aprovechas el servicio de [Github Pages](https://help.github.com/articles/what-is-github-pages/). 
-
-Dos referencias que les podrían ser útiles ahora: 
-
-- [¿Cómo se utiliza Github pages?](https://developer.mozilla.org/es/docs/Learn/Using_Github_pages)
-
-- [Daniel Shiffman explica en YouTube como configurar una GitHub Page](https://youtu.be/bFVtrlyH-kc)
-
-Y una que podría ser útil más adelante: 
-
-- [Configurar GitHub Pages para usar dominios.cl](https://medium.com/@ggerena/configurar-github-pages-para-usar-dominios-cl-13c1a644699f)
+Para más adelante podría ser útil saber que es posible [configurar GitHub Pages para usar dominios.cl](https://medium.com/@ggerena/configurar-github-pages-para-usar-dominios-cl-13c1a644699f)
