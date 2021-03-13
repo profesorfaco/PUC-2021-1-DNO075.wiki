@@ -1,5 +1,7 @@
 **JavaScript es un lenguaje de programación con el que se pueden escribir secuencias de instrucciones con las que una computadora realizará una tarea determinada desde y para una página web**.
 
+Por ejemplo, con JavaScript puedo preguntarle al computador qué hora es (desde la página), para definir el "buenas…" más adecuadas (para la página).
+
 Su estructura puede variar, dependiendo de la lógica de cada instrucción, la [versión](https://www.w3schools.com/js/js_versions.asp) en uso, la biblioteca (*library*) en la que nos apoyemos, o el *framework* de programación en el que se basa el trabajo. 
 
 Podemos imaginar que una biblioteca de programación es como una selección de ingredientes listos para poder preparar determinado tipo de comida sin necesidad de ser cocinero experto. Pero el *framework* se parece más a una cocina.
