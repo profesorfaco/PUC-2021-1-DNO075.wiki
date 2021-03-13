@@ -1,4 +1,4 @@
-**HTML significa HyperText Markup Language**. 
+**HTML: HyperText Markup Language**. 
 
 HTML es el lenguaje estándar que describe la estructura de las páginas web. 
 
