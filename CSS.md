@@ -1,4 +1,4 @@
-**CSS significa Cascading Style Sheets**. 
+**CSS: Cascading Style Sheets**. 
 
 CSS es un lenguaje estándar que describe la presentación de la estructura de las páginas web. Dicho de otro modo, con CSS se describe cómo se muestra lo que contiene la página.
 
