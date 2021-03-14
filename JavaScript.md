@@ -10,7 +10,7 @@ Hay bibliotecas (*libraries*) de JavaScript tales como [chartist.js](http://gion
 
 Los *frameworks* son bibliotecas que tienen por objetivo facilitar la creación de aplicaciones complejas, ofreciendo opciones para construirlas de forma más previsible y homogénea, lo que favorece su crecimiento iterativo e incremental. Por nombrar un par, tenemos a [react.js](https://reactjs.org/) y [vue.js](https://v3.vuejs.org/). Debido a su complejidad, los *frameworks* no serán asunto de este optativo.
 
-Para complementar esta introducción básica, conviene echarle un vistazo a: 
+Para complementar esta introducción, conviene echarle un vistazo a: 
 
 - [¿Cómo agregas JavaScript a tu página?](https://developer.mozilla.org/es/docs/Learn/JavaScript/First_steps/What_is_JavaScript#%C2%BFc%C3%B3mo_agregas_javascript_a_tu_p%C3%A1gina)
 
